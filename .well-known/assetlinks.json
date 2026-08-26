@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.lotus_garden_hotel.twa",
+    "sha256_cert_fingerprints": ["1B:51:D4:8C:54:A3:6D:9E:58:D8:01:EA:04:6C:6D:EB:65:A4:F0:67:1F:12:06:C6:A3:34:9A:09:F1:35:47:BD"]
+  }
+}]
