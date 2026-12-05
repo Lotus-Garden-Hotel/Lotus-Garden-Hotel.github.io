@@ -1,18 +1,27 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.lotus_garden_hotel.twa",
-      "sha256_cert_fingerprints": ["1B:51:D4:8C:54:A3:6D:9E:58:D8:01:EA:04:6C:6D:EB:65:A4:F0:67:1F:12:06:C6:A3:34:9A:09:F1:35:47:BD"]
+      "sha256_cert_fingerprints": [
+        "1B:51:D4:8C:54:A3:6D:9E:58:D8:01:EA:04:6C:6D:EB:65:A4:F0:67:1F:12:06:C6:A3:34:9A:09:F1:35:47:BD"
+      ]
     }
   },
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.lotus.venue",
-      "sha256_cert_fingerprints": ["D8:D5:FB:66:E6:67:EC:63:72:8B:94:ED:49:FC:C3:C9:43:C8:37:11:41:88:59:54:C6:24:62:99:62:7F:F4:43", "A5:F6:4C:2A:B6:4A:94:CB:D0:6D:1D:23:2E:4A:B2:FA:E0:AC:E4:C5:6E:B6:42:99:41:92:77:54:99:82:73:19"]
+      "sha256_cert_fingerprints": [
+        "D8:D5:FB:66:E6:67:EC:63:72:8B:94:ED:49:FC:C3:C9:43:C8:37:11:41:88:59:54:C6:24:62:99:62:7F:F4:43",
+        "16:23:C8:56:8C:04:D0:E7:1E:14:69:29:BF:5C:9A:F0:E7:31:19:4B:9B:7D:12:2F:54:44:85:05:A0:F2:DD:1B"
+      ]
     }
   }
 ]
